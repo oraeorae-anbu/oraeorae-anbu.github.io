@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://oraeorae-anbu.github.io/oraeorae/sitemap.xml
